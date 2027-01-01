@@ -8,7 +8,7 @@ require (
 	github.com/hansmi/paperhooks v0.0.18
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	github.com/prometheus/exporter-toolkit v0.21.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/tools v0.54.0
